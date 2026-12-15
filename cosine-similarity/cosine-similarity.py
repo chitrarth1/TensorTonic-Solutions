@@ -14,10 +14,7 @@ def cosine_similarity(a: list, b: list) -> float:
 
     for i in range(N):
         sum1=sum1+a[i]**2
-    for i in range(N):
         sum2=sum2+b[i]**2
-    
-    for i in range(N):
         prod=prod+(a[i]*b[i])
 
     norm=np.sqrt(sum1)*np.sqrt(sum2)
