@@ -39,6 +39,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [SELU Activation](https://www.tensortonic.com/problems/selu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply SELU activation element-wise with scaled positive values and exponential negative values. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Implement Tanh Activation](https://www.tensortonic.com/problems/tanh-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the hyperbolic tangent activation element-wise with outputs bounded between minus one and one. |
+| [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/chitrarth1211?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
